@@ -1,0 +1,7 @@
+PRA Rulebook – Own Funds Part – Article 26:
+Common Equity Tier 1 instruments shall be recognised as CET1 capital
+provided they are fully paid-in, issued directly by the institution,
+and meet permanence and loss-absorption requirements.
+
+COREP C01.00 Instructions:
+Row 010, Column 010 shall include the amount of CET1 instruments.
